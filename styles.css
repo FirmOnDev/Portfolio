@@ -1,0 +1,27 @@
+.card{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: solid;
+    border-color: #fd873d;
+    border-radius: 12px;
+    background-color: rgb(247, 170, 70);
+    width: 90%;
+    margin: 0 auto;
+}
+body {
+  background-color: #faaa7c;
+}
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+nav{
+    width: 100%;
+    padding: 1px;
+    margin: 0px;
+    
+}
