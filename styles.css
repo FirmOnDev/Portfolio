@@ -46,3 +46,22 @@ ul a:hover {
   text-decoration: none;
   background-color:rgb(41, 38, 38)
 }
+.IT_card{
+  display:flex;
+  align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: solid;
+    border-color: #fd873d;
+    border-radius: 12px;
+    background-color: rgb(247, 170, 70);
+    width: 90%;
+    margin-top:30px;
+    margin: 30px auto 0;
+    flex-direction: row-reverse;
+}
+.IT-img{
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+}
